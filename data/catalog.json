@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-15T06:58:15.019Z",
-  "total": 835,
+  "generatedAt": "2026-11-29T12:35:15.700Z",
+  "total": 838,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -8601,10 +8601,37 @@
       "path": "skills/golang-pro/SKILL.md"
     },
     {
+      "id": "govisit-get-blog-post",
+      "name": "govisit-get-blog-post",
+      "description": "Read the current GoVisit blog article or a selected section. Use it to extract the article's published content and context, including available FAQs and related posts. Returns structured content with source and coverage information.",
+      "category": "general",
+      "tags": [
+        "govisit",
+        "get",
+        "blog",
+        "post"
+      ],
+      "triggers": [
+        "govisit",
+        "get",
+        "blog",
+        "post",
+        "read",
+        "current",
+        "article",
+        "selected",
+        "section",
+        "extract",
+        "published",
+        "content"
+      ],
+      "path": "skills/govisit-get-blog-post/SKILL.md"
+    },
+    {
       "id": "govisit-get-category-overview",
       "name": "govisit-get-category-overview",
-      "description": "Read the published overview for the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Identify a place category on a GoVisit destination page. Use it to confirm the category and its destination before browsing the places listed under it. Returns the published label and code, with a parent category and count where available.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8616,22 +8643,22 @@
         "get",
         "category",
         "overview",
-        "read",
-        "published",
-        "selected",
+        "identify",
+        "place",
         "destination",
         "page",
-        "agent",
-        "evidence",
-        "through"
+        "confirm",
+        "before",
+        "browsing",
+        "places"
       ],
       "path": "skills/govisit-get-category-overview/SKILL.md"
     },
     {
       "id": "govisit-get-category-section",
       "name": "govisit-get-category-section",
-      "description": "Read one published section for the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read a section of a GoVisit destination category page. Use it to understand the category or inspect the place cards the page presents. Returns the selected overview or places section with its source page and freshness.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8644,21 +8671,21 @@
         "category",
         "section",
         "read",
-        "one",
-        "published",
-        "selected",
         "destination",
         "page",
-        "agent",
-        "evidence"
+        "understand",
+        "inspect",
+        "place",
+        "cards",
+        "presents"
       ],
       "path": "skills/govisit-get-category-section/SKILL.md"
     },
     {
       "id": "govisit-get-collection-overview",
       "name": "govisit-get-collection-overview",
-      "description": "Read the published overview for the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the published introduction to a GoVisit destination collection. Use it to understand the collection's theme, confirm which destination it belongs to, and decide whether to explore its entries. Returns the title, description, and published count where available.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8672,20 +8699,20 @@
         "overview",
         "read",
         "published",
-        "selected",
+        "introduction",
         "destination",
-        "page",
-        "agent",
-        "evidence",
-        "through"
+        "understand",
+        "theme",
+        "confirm",
+        "which"
       ],
       "path": "skills/govisit-get-collection-overview/SKILL.md"
     },
     {
       "id": "govisit-get-collection-section",
       "name": "govisit-get-collection-section",
-      "description": "Read one published section for the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read one section of a GoVisit destination collection. Use it to inspect the collection introduction or the place cards gathered under its theme. Returns the selected section as published, with its canonical source page and freshness.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8699,20 +8726,20 @@
         "section",
         "read",
         "one",
-        "published",
-        "selected",
         "destination",
-        "page",
-        "agent",
-        "evidence"
+        "inspect",
+        "introduction",
+        "place",
+        "cards",
+        "gathered"
       ],
       "path": "skills/govisit-get-collection-section/SKILL.md"
     },
     {
       "id": "govisit-get-destination-overview",
       "name": "govisit-get-destination-overview",
-      "description": "Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an introduction before exploring its places or activities. Returns the overview with its canonical page and freshness.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8726,20 +8753,20 @@
         "overview",
         "read",
         "published",
-        "fields",
-        "selected",
-        "agent",
-        "evidence",
-        "through",
-        "http"
+        "identify",
+        "understand",
+        "geographic",
+        "context",
+        "introduction",
+        "before"
       ],
       "path": "skills/govisit-get-destination-overview/SKILL.md"
     },
     {
       "id": "govisit-get-destination-section",
       "name": "govisit-get-destination-section",
-      "description": "Read one published section of the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read one published section of a GoVisit destination page. Use it to explore the part that matches the traveler's question, such as highlights, collections, activities, or recent updates. Returns the selected section as published on that page.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8754,19 +8781,19 @@
         "read",
         "one",
         "published",
-        "selected",
-        "agent",
-        "evidence",
-        "through",
-        "http"
+        "page",
+        "explore",
+        "part",
+        "matches",
+        "traveler"
       ],
       "path": "skills/govisit-get-destination-section/SKILL.md"
     },
     {
       "id": "govisit-get-documentation-page",
       "name": "govisit-get-documentation-page",
-      "description": "Read bounded structured content from the selected published article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read a specific GoVisit documentation article or one of its sections. Use it to retrieve instructions or reference material after identifying the right page. Returns structured published content, its canonical URL, and any truncation information.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8779,21 +8806,21 @@
         "documentation",
         "page",
         "read",
-        "bounded",
-        "structured",
-        "content",
-        "selected",
-        "published",
+        "specific",
         "article",
-        "agent"
+        "one",
+        "sections",
+        "retrieve",
+        "instructions",
+        "reference"
       ],
       "path": "skills/govisit-get-documentation-page/SKILL.md"
     },
     {
       "id": "govisit-get-page-faq",
       "name": "govisit-get-page-faq",
-      "description": "Read the published questions and answers on the selected blog or documentation article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the published questions and answers on the current GoVisit blog or documentation page. Use it to find an answer already provided by that page. An optional search narrows the returned entries, which include links back to their source.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8809,18 +8836,18 @@
         "published",
         "questions",
         "answers",
-        "selected",
+        "current",
         "blog",
         "documentation",
-        "article"
+        "find"
       ],
       "path": "skills/govisit-get-page-faq/SKILL.md"
     },
     {
       "id": "govisit-get-place-overview",
       "name": "govisit-get-place-overview",
-      "description": "Read the published overview fields for the selected place. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the published profile for a GoVisit place. Use it to understand what the place is, where it is, and what the profile says about it. Returns the main description and identifying details, with the canonical page and freshness information.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8834,20 +8861,20 @@
         "overview",
         "read",
         "published",
-        "fields",
-        "selected",
-        "agent",
-        "evidence",
-        "through",
-        "http"
+        "profile",
+        "understand",
+        "what",
+        "where",
+        "says",
+        "about"
       ],
       "path": "skills/govisit-get-place-overview/SKILL.md"
     },
     {
       "id": "govisit-get-place-section",
       "name": "govisit-get-place-section",
-      "description": "Read one published section of the selected place, including spatial details when requested. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read one section of a published GoVisit place profile. Use it when a traveler needs detail on a particular part of the profile, such as location, experiences, accessibility, or nearby places. Returns the selected section and its source page.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8862,19 +8889,19 @@
         "read",
         "one",
         "published",
-        "selected",
-        "including",
-        "spatial",
-        "details",
-        "requested"
+        "profile",
+        "traveler",
+        "detail",
+        "particular",
+        "part"
       ],
       "path": "skills/govisit-get-place-section/SKILL.md"
     },
     {
       "id": "govisit-get-place-visit-facts",
       "name": "govisit-get-place-visit-facts",
-      "description": "Read compact, normalized visit facts for the selected place. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the practical facts GoVisit publishes for a visit to this place. Use it to plan a visit or answer logistics questions about getting there, making contact, and what to expect. Returns compact facts with the source page and its freshness.",
+      "category": "general",
       "tags": [
         "govisit",
         "get",
@@ -8889,19 +8916,19 @@
         "visit",
         "facts",
         "read",
-        "compact",
-        "normalized",
-        "selected",
-        "agent",
-        "published",
-        "evidence"
+        "practical",
+        "publishes",
+        "plan",
+        "answer",
+        "logistics",
+        "questions"
       ],
       "path": "skills/govisit-get-place-visit-facts/SKILL.md"
     },
     {
       "id": "govisit-get-statistics",
       "name": "govisit-get-statistics",
-      "description": "Use when an agent needs exact GoVisit catalog coverage counts for the physical World or a selected Destination, with observation dates and provenance.",
+      "description": "Read published GoVisit catalog coverage counts for the world or the destination in scope. Use it to answer how much of the catalog is covered and when it was measured. Results include observation metadata and distinguish missing counts from measured zeroes.",
       "category": "general",
       "tags": [
         "govisit",
@@ -8912,23 +8939,23 @@
         "govisit",
         "get",
         "statistics",
-        "agent",
-        "exact",
+        "read",
+        "published",
         "catalog",
         "coverage",
         "counts",
-        "physical",
         "world",
-        "selected",
-        "destination"
+        "destination",
+        "scope",
+        "answer"
       ],
       "path": "skills/govisit-get-statistics/SKILL.md"
     },
     {
       "id": "govisit-list-category-places",
       "name": "govisit-list-category-places",
-      "description": "Filter the published place cards shown on the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Browse or filter the place cards shown for one category within a GoVisit destination. Use it to shortlist places from that category page and follow their profiles. Results cover the page's published selection.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -8940,22 +8967,22 @@
         "list",
         "category",
         "places",
+        "browse",
         "filter",
-        "published",
         "place",
         "cards",
         "shown",
-        "selected",
-        "destination",
-        "page"
+        "one",
+        "within",
+        "destination"
       ],
       "path": "skills/govisit-list-category-places/SKILL.md"
     },
     {
       "id": "govisit-list-collection-places",
       "name": "govisit-list-collection-places",
-      "description": "Filter the published place cards shown on the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Browse or filter the published place cards in a named GoVisit destination collection. Use it to pick entries that fit the traveler's needs and open their profiles. The results reflect the collection's published selection.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -8967,22 +8994,22 @@
         "list",
         "collection",
         "places",
+        "browse",
         "filter",
         "published",
         "place",
         "cards",
-        "shown",
-        "selected",
+        "named",
         "destination",
-        "page"
+        "pick"
       ],
       "path": "skills/govisit-list-collection-places/SKILL.md"
     },
     {
       "id": "govisit-list-destination-activities",
       "name": "govisit-list-destination-activities",
-      "description": "Read the bounded published activities shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Browse the activities featured on a GoVisit destination page. Use it to discover experiences the destination presents and follow their links for more detail. Results reflect the activities published on the selected page.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -8994,22 +9021,22 @@
         "list",
         "destination",
         "activities",
-        "read",
-        "bounded",
-        "published",
-        "shown",
+        "browse",
+        "featured",
         "page",
-        "agent",
-        "evidence",
-        "through"
+        "discover",
+        "experiences",
+        "presents",
+        "follow",
+        "links"
       ],
       "path": "skills/govisit-list-destination-activities/SKILL.md"
     },
     {
       "id": "govisit-list-destination-categories",
       "name": "govisit-list-destination-categories",
-      "description": "Read the published category projection shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "List the categories shown on a GoVisit destination page. Use it to see how that destination organizes its places and choose a category to explore next. Returns published labels and codes with parent relationships and counts where available.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -9021,22 +9048,22 @@
         "list",
         "destination",
         "categories",
-        "read",
-        "published",
-        "category",
-        "projection",
         "shown",
         "page",
-        "agent",
-        "evidence"
+        "see",
+        "how",
+        "organizes",
+        "places",
+        "choose",
+        "category"
       ],
       "path": "skills/govisit-list-destination-categories/SKILL.md"
     },
     {
       "id": "govisit-list-destination-highlights",
       "name": "govisit-list-destination-highlights",
-      "description": "Read the bounded published highlights shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Read the highlights featured on a GoVisit destination page. Use it to get a quick orientation or start a shortlist of notable places to explore. Returns the published highlight cards and links for the selected destination.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -9049,21 +9076,21 @@
         "destination",
         "highlights",
         "read",
-        "bounded",
-        "published",
-        "shown",
+        "featured",
         "page",
-        "agent",
-        "evidence",
-        "through"
+        "get",
+        "quick",
+        "orientation",
+        "start",
+        "shortlist"
       ],
       "path": "skills/govisit-list-destination-highlights/SKILL.md"
     },
     {
       "id": "govisit-list-destination-places",
       "name": "govisit-list-destination-places",
-      "description": "Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and follow their profile links. Results cover the published page selection.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -9075,22 +9102,22 @@
         "list",
         "destination",
         "places",
+        "browse",
         "filter",
-        "published",
         "place",
         "cards",
-        "already",
-        "present",
+        "shown",
         "page",
-        "agent"
+        "shortlist",
+        "featured"
       ],
       "path": "skills/govisit-list-destination-places/SKILL.md"
     },
     {
       "id": "govisit-list-related-places",
       "name": "govisit-list-related-places",
-      "description": "Find bounded, page-local related place cards using optional published-field filters. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Browse or filter the related place cards shown on a GoVisit place profile. Use it to discover published nearby suggestions around the selected place and follow their profile links. Results cover the related places featured on that page.",
+      "category": "general",
       "tags": [
         "govisit",
         "list",
@@ -9102,21 +9129,74 @@
         "list",
         "related",
         "places",
-        "find",
-        "bounded",
-        "page",
-        "local",
+        "browse",
+        "filter",
         "place",
         "cards",
-        "optional",
+        "shown",
+        "profile",
+        "discover",
         "published"
       ],
       "path": "skills/govisit-list-related-places/SKILL.md"
     },
     {
+      "id": "govisit-search-availability",
+      "name": "govisit-search-availability",
+      "description": "Find bookable options for supported hotels, restaurants, tours, activities and experiences, and transport services. Search using the requested dates or time and party size. Returns matching options, rates or prices when supplied, and a prefilled booking URL where available.",
+      "category": "general",
+      "tags": [
+        "govisit",
+        "search",
+        "availability"
+      ],
+      "triggers": [
+        "govisit",
+        "search",
+        "availability",
+        "find",
+        "bookable",
+        "options",
+        "supported",
+        "hotels",
+        "restaurants",
+        "tours",
+        "activities",
+        "experiences"
+      ],
+      "path": "skills/govisit-search-availability/SKILL.md"
+    },
+    {
+      "id": "govisit-search-blog-posts",
+      "name": "govisit-search-blog-posts",
+      "description": "Find articles among the posts shown on the current GoVisit blog index. Use it to identify relevant articles by topic, title, or author. Returns matching summaries and links, with coverage information for the index page searched.",
+      "category": "general",
+      "tags": [
+        "govisit",
+        "search",
+        "blog",
+        "posts"
+      ],
+      "triggers": [
+        "govisit",
+        "search",
+        "blog",
+        "posts",
+        "find",
+        "articles",
+        "among",
+        "shown",
+        "current",
+        "index",
+        "identify",
+        "relevant"
+      ],
+      "path": "skills/govisit-search-blog-posts/SKILL.md"
+    },
+    {
       "id": "govisit-search-destinations",
       "name": "govisit-search-destinations",
-      "description": "Search GoVisit destinations by name or traveler intent and return canonical destination codes and URLs. Use when a traveler needs to identify or explore a country, region, district, city, or highlight.",
+      "description": "Find GoVisit destinations by name or travel intent. Use it to identify the right geographic area before exploring its places, activities, or collections. Returns matching destinations with stable codes, canonical links, and the scope searched.",
       "category": "general",
       "tags": [
         "govisit",
@@ -9127,23 +9207,23 @@
         "govisit",
         "search",
         "destinations",
+        "find",
         "name",
-        "traveler",
+        "travel",
         "intent",
-        "return",
-        "canonical",
-        "destination",
-        "codes",
-        "urls",
-        "identify"
+        "identify",
+        "right",
+        "geographic",
+        "area",
+        "before"
       ],
       "path": "skills/govisit-search-destinations/SKILL.md"
     },
     {
       "id": "govisit-search-documentation",
       "name": "govisit-search-documentation",
-      "description": "Search the published documentation links rendered on the selected documentation index page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "category": "architecture",
+      "description": "Find relevant published documentation linked from the current GoVisit documentation index. Use it to locate a guide or reference before reading its content. Returns matching document titles and canonical links from that index.",
+      "category": "general",
       "tags": [
         "govisit",
         "search",
@@ -9153,22 +9233,22 @@
         "govisit",
         "search",
         "documentation",
+        "find",
+        "relevant",
         "published",
-        "links",
-        "rendered",
-        "selected",
+        "linked",
+        "current",
         "index",
-        "page",
-        "agent",
-        "evidence",
-        "through"
+        "locate",
+        "reference",
+        "before"
       ],
       "path": "skills/govisit-search-documentation/SKILL.md"
     },
     {
       "id": "govisit-search-places",
       "name": "govisit-search-places",
-      "description": "Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.",
+      "description": "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.",
       "category": "general",
       "tags": [
         "govisit",
@@ -9179,15 +9259,15 @@
         "govisit",
         "search",
         "places",
+        "find",
         "name",
+        "what",
         "traveler",
-        "intent",
-        "optionally",
-        "constrained",
-        "country",
-        "destination",
-        "proximity",
-        "candidate"
+        "wants",
+        "do",
+        "identify",
+        "specific",
+        "place"
       ],
       "path": "skills/govisit-search-places/SKILL.md"
     },
