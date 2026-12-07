@@ -1,8 +1,8 @@
 # Skill Catalog
 
-Generated at: 2026-11-20T19:55:44.829Z
+Generated at: 2026-12-07T21:17:59.204Z
 
-Total skills: 814
+Total skills: 815
 
 ## architecture (66)
 
@@ -402,7 +402,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `viral-generator-builder` | Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. Covers t... | viral, generator, builder | viral, generator, builder, building, shareable, go, name, generators, quiz, makers, avatar, creators |
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing... | webapp | webapp, testing, toolkit, interacting, local, web, applications, playwright, supports, verifying, frontend, functionality |
 
-## general (179)
+## general (180)
 
 | Skill | Description | Tags | Triggers |
 | --- | --- | --- | --- |
@@ -498,6 +498,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `infinite-gratitude` | Multi-agent research skill for parallel research execution (10 agents, battle-tested with real case studies). | infinite, gratitude | infinite, gratitude, multi, agent, research, skill, parallel, execution, 10, agents, battle, tested |
 | `interactive-portfolio` | Expert in building portfolios that actually land jobs and clients - not just showing work, but creating memorable experiences. Covers developer portfolios, d... | interactive, portfolio | interactive, portfolio, building, portfolios, actually, land, jobs, clients, just, showing, work, creating |
 | `iso-13485-certification` | Comprehensive toolkit for preparing ISO 13485 certification documentation for medical device Quality Management Systems. Use when users need help with ISO 13... | iso, 13485, certification | iso, 13485, certification, toolkit, preparing, documentation, medical, device, quality, users, qms, including |
+| `kunavo` | Use Kunavo for model discovery, prepaid media generation, task recovery, and per-key usage when the user explicitly requests Kunavo. | kunavo | kunavo, model, discovery, prepaid, media, generation, task, recovery, per, key, usage, user |
 | `last30days` | Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool. | last30days | last30days, research, topic, last, 30, days, reddit, web, become, write, copy, paste |
 | `latex-posters` | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scient... | latex, posters | latex, posters, professional, research, beamerposter, tikzposter, baposter, conference, presentations, academic, scientific, communication |
 | `ledger-tasks-yylo` | YYLO Ledger task management. Create, list, search, get, mark, update, archive, deps, ready, order, and merge workflows without editing Ledger storage directly. | ledger, tasks, yylo | ledger, tasks, yylo, task, list, search, get, mark, update, archive, deps, order |

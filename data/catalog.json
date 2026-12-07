@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-20T19:55:44.829Z",
-  "total": 814,
+  "generatedAt": "2026-12-07T21:17:59.204Z",
+  "total": 815,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -9844,6 +9844,30 @@
         "orchestration"
       ],
       "path": "skills/kubernetes-architect/SKILL.md"
+    },
+    {
+      "id": "kunavo",
+      "name": "kunavo",
+      "description": "Use Kunavo for model discovery, prepaid media generation, task recovery, and per-key usage when the user explicitly requests Kunavo.",
+      "category": "general",
+      "tags": [
+        "kunavo"
+      ],
+      "triggers": [
+        "kunavo",
+        "model",
+        "discovery",
+        "prepaid",
+        "media",
+        "generation",
+        "task",
+        "recovery",
+        "per",
+        "key",
+        "usage",
+        "user"
+      ],
+      "path": "skills/kunavo/SKILL.md"
     },
     {
       "id": "labarchive-integration",

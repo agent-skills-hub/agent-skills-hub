@@ -326,6 +326,8 @@ See `LICENSE` for details.
 
 ## Acknowledgement
 
+- [Kunavo](https://github.com/cooldk/kunavo-claude-plugin): MIT skill for the prepaid Kunavo API; contributed by its operator with AI assistance.
+
 This project is built on top of  
 [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) [MIT license](https://github.com/sickn33/antigravity-awesome-skills?tab=MIT-1-ov-file#readme).
 
