@@ -3555,6 +3555,15 @@
     "source": "unknown"
   },
   {
+    "id": "kunavo",
+    "path": "skills/kunavo",
+    "category": "uncategorized",
+    "name": "kunavo",
+    "description": "Use Kunavo for model discovery, prepaid media generation, task recovery, and per-key usage when the user explicitly requests Kunavo.",
+    "risk": "critical",
+    "source": "https://github.com/cooldk/kunavo-claude-plugin/tree/de12f33621988d428fce6fb1c022610a1591a5e3/skills/kunavo"
+  },
+  {
     "id": "labarchive-integration",
     "path": "skills/labarchive-integration",
     "category": "uncategorized",
