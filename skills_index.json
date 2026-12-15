@@ -3159,6 +3159,15 @@
     "source": "unknown"
   },
   {
+    "id": "health-vietnam-lab-interpreter",
+    "path": "skills/health-vietnam-lab-interpreter",
+    "category": "uncategorized",
+    "name": "health-vietnam-lab-interpreter",
+    "description": "Interpret routine clinical lab results (HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR, SI mmol/L vs mg/dL) using Health Vietnam's zero-auth Remote MCP and 15-language directory.",
+    "risk": "safe",
+    "source": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  {
     "id": "hedgefundmonitor",
     "path": "skills/hedgefundmonitor",
     "category": "uncategorized",

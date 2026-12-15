@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-20T19:55:44.829Z",
-  "total": 814,
+  "generatedAt": "2026-12-15T18:05:40.837Z",
+  "total": 815,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -8770,6 +8770,33 @@
         "level"
       ],
       "path": "skills/haskell-pro/SKILL.md"
+    },
+    {
+      "id": "health-vietnam-lab-interpreter",
+      "name": "health-vietnam-lab-interpreter",
+      "description": "Interpret routine clinical lab results (HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR, SI mmol/L vs mg/dL) using Health Vietnam's zero-auth Remote MCP and 15-language directory.",
+      "category": "security",
+      "tags": [
+        "health",
+        "vietnam",
+        "lab",
+        "interpreter"
+      ],
+      "triggers": [
+        "health",
+        "vietnam",
+        "lab",
+        "interpreter",
+        "interpret",
+        "routine",
+        "clinical",
+        "results",
+        "hba1c",
+        "lipids",
+        "ckd",
+        "epi"
+      ],
+      "path": "skills/health-vietnam-lab-interpreter/SKILL.md"
     },
     {
       "id": "hedgefundmonitor",
