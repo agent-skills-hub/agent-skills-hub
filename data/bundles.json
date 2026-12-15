@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T19:55:44.829Z",
+  "generatedAt": "2026-12-15T18:05:40.837Z",
   "bundles": {
     "core-dev": {
       "description": "Core development skills across languages, frameworks, and backend/frontend fundamentals.",
@@ -233,6 +233,7 @@
         "gdpr-data-handling",
         "graphql-architect",
         "gwas-database",
+        "health-vietnam-lab-interpreter",
         "hedgefundmonitor",
         "hugging-face-jobs",
         "hybrid-cloud-architect",

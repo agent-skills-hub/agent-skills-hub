@@ -1,8 +1,8 @@
 # Skill Catalog
 
-Generated at: 2026-11-20T19:55:44.829Z
+Generated at: 2026-12-15T18:05:40.837Z
 
-Total skills: 814
+Total skills: 815
 
 ## architecture (66)
 
@@ -687,7 +687,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `xquik-social-research` | Research public X data with Xquik. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, monitoring pla... | xquik, social, research | xquik, social, research, public, data, tweet, search, lookup, user, discovery, profile, timelines |
 | `zarr-python` | Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing... | zarr, python | zarr, python, chunked, arrays, cloud, storage, compressed, parallel, s3, gcs, integration, numpy |
 
-## security (122)
+## security (123)
 
 | Skill | Description | Tags | Triggers |
 | --- | --- | --- | --- |
@@ -736,6 +736,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `gdpr-data-handling` | Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when building systems that process EU persona... | gdpr, data, handling | gdpr, data, handling, compliant, consent, subject, rights, privacy, building, process, eu, personal |
 | `graphql-architect` | Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and design real... | graphql | graphql, architect, federation, performance, optimization, enterprise, security, scalable, schemas, caching, real, time |
 | `gwas-database` | Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-values and summary statistics, for genetic... | gwas, database | gwas, database, query, nhgri, ebi, catalog, snp, trait, associations, search, variants, rs |
+| `health-vietnam-lab-interpreter` | Interpret routine clinical lab results (HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR, SI mmol/L vs mg/dL) using Health Vietnam's zero-auth Remote MCP and... | health, vietnam, lab, interpreter | health, vietnam, lab, interpreter, interpret, routine, clinical, results, hba1c, lipids, ckd, epi |
 | `hedgefundmonitor` | Query the OFR (Office of Financial Research) Hedge Fund Monitor API for hedge fund data including SEC Form PF aggregated statistics, CFTC Traders in Financia... | hedgefundmonitor | hedgefundmonitor, query, ofr, office, financial, research, hedge, fund, monitor, api, data, including |
 | `html-injection-testing` | This skill should be used when the user asks to "test for HTML injection", "inject HTML into web pages", "perform HTML injection attacks", "deface web applic... | html, injection | html, injection, testing, skill, should, used, user, asks, test, inject, web, pages |
 | `hugging-face-jobs` | This skill should be used when users want to run any workload on Hugging Face Jobs infrastructure. Covers UV scripts, Docker-based jobs, hardware selection, ... | hugging, face, jobs | hugging, face, jobs, skill, should, used, users, want, run, any, workload, infrastructure |
