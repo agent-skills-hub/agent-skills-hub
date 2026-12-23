@@ -1,8 +1,8 @@
 # Skill Catalog
 
-Generated at: 2026-11-20T19:55:44.829Z
+Generated at: 2026-12-23T08:57:47.526Z
 
-Total skills: 814
+Total skills: 815
 
 ## architecture (66)
 
@@ -75,7 +75,7 @@ Total skills: 814
 | `workflow-patterns` | Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or understanding th... |  | skill, implementing, tasks, according, conductor, tdd, handling, phase, checkpoints, managing, git, commits |
 | `zapier-make-patterns` | No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes without writing code.... | zapier, make | zapier, make, no, code, automation, democratizes, building, formerly, integromat, let, non, developers |
 
-## business (39)
+## business (40)
 
 | Skill | Description | Tags | Triggers |
 | --- | --- | --- | --- |
@@ -117,6 +117,7 @@ Total skills: 814
 | `startup-business-analyst-financial-projections` | Create detailed 3-5 year financial model with revenue, costs, cash flow, and scenarios | startup, business, analyst, financial, projections | startup, business, analyst, financial, projections, detailed, year, model, revenue, costs, cash, flow |
 | `startup-business-analyst-market-opportunity` | Generate comprehensive market opportunity analysis with TAM/SAM/SOM calculations | startup, business, analyst, market, opportunity | startup, business, analyst, market, opportunity, generate, analysis, tam, sam, som, calculations |
 | `startup-financial-modeling` | This skill should be used when the user asks to "create financial projections", "build a financial model", "forecast revenue", "calculate burn rate", "estima... | startup, financial, modeling | startup, financial, modeling, skill, should, used, user, asks, projections, model, forecast, revenue |
+| `taskade-launch-app` | Take a goal in one sentence to a Taskade Genesis app with a live link. Use when the user wants a business app, client portal or booking page built. | taskade, launch, app | taskade, launch, app, take, goal, one, sentence, genesis, live, link, user, wants |
 | `team-composition-analysis` | This skill should be used when the user asks to "plan team structure", "determine hiring needs", "design org chart", "calculate compensation", "plan equity a... | team, composition | team, composition, analysis, skill, should, used, user, asks, plan, structure, determine, hiring |
 
 ## data-ai (179)
