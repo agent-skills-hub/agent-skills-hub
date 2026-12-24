@@ -6417,6 +6417,15 @@
     "source": "unknown"
   },
   {
+    "id": "taskade-launch-app",
+    "path": "skills/taskade-launch-app",
+    "category": "uncategorized",
+    "name": "taskade-launch-app",
+    "description": "Take a goal in one sentence to a Taskade Genesis app with a live link. Use when the user wants a business app, client portal or booking page built.",
+    "risk": "critical",
+    "source": "https://github.com/taskade/skills/tree/main/plugins/taskade/skills/taskade-launch-app"
+  },
+  {
     "id": "tavily-web",
     "path": "skills/tavily-web",
     "category": "uncategorized",

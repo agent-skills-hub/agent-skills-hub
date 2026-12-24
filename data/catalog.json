@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-20T19:55:44.829Z",
-  "total": 814,
+  "generatedAt": "2026-12-23T08:57:47.526Z",
+  "total": 815,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -17560,6 +17560,32 @@
         "architecture"
       ],
       "path": "skills/tailwind-patterns/SKILL.md"
+    },
+    {
+      "id": "taskade-launch-app",
+      "name": "taskade-launch-app",
+      "description": "Take a goal in one sentence to a Taskade Genesis app with a live link. Use when the user wants a business app, client portal or booking page built.",
+      "category": "business",
+      "tags": [
+        "taskade",
+        "launch",
+        "app"
+      ],
+      "triggers": [
+        "taskade",
+        "launch",
+        "app",
+        "take",
+        "goal",
+        "one",
+        "sentence",
+        "genesis",
+        "live",
+        "link",
+        "user",
+        "wants"
+      ],
+      "path": "skills/taskade-launch-app/SKILL.md"
     },
     {
       "id": "tavily-web",
