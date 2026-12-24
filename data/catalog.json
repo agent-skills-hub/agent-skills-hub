@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-20T19:55:44.829Z",
-  "total": 814,
+  "generatedAt": "2026-12-24T15:53:57.585Z",
+  "total": 815,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -5801,6 +5801,31 @@
         "analyzing"
       ],
       "path": "skills/distributed-tracing/SKILL.md"
+    },
+    {
+      "id": "diypets-creator",
+      "name": "diypets-creator",
+      "description": "Use this skill when a user wants to create, rig, animate or control a desktop mascot pet from SVG through the DIYPets MCP server.",
+      "category": "general",
+      "tags": [
+        "diypets",
+        "creator"
+      ],
+      "triggers": [
+        "diypets",
+        "creator",
+        "skill",
+        "user",
+        "wants",
+        "rig",
+        "animate",
+        "control",
+        "desktop",
+        "mascot",
+        "pet",
+        "svg"
+      ],
+      "path": "skills/diypets-creator/SKILL.md"
     },
     {
       "id": "django-pro",

@@ -1,8 +1,8 @@
 # Skill Catalog
 
-Generated at: 2026-11-20T19:55:44.829Z
+Generated at: 2026-12-24T15:53:57.585Z
 
-Total skills: 814
+Total skills: 815
 
 ## architecture (66)
 
@@ -402,7 +402,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `viral-generator-builder` | Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. Covers t... | viral, generator, builder | viral, generator, builder, building, shareable, go, name, generators, quiz, makers, avatar, creators |
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing... | webapp | webapp, testing, toolkit, interacting, local, web, applications, playwright, supports, verifying, frontend, functionality |
 
-## general (179)
+## general (180)
 
 | Skill | Description | Tags | Triggers |
 | --- | --- | --- | --- |
@@ -464,6 +464,7 @@ TRIGGER: "shopify", "shopify app", "checkout extension",... | shopify | shopify,
 | `design-md` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | md | md, analyze, stitch, synthesize, semantic, files |
 | `diffdock` | Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual screening, for structure-based drug desig... | diffdock | diffdock, diffusion, molecular, docking, predict, protein, ligand, binding, poses, pdb, smiles, confidence |
 | `dispatching-parallel-agents` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | dispatching, parallel, agents | dispatching, parallel, agents, facing, independent, tasks, worked, without, shared, state, sequential, dependencies |
+| `diypets-creator` | Use this skill when a user wants to create, rig, animate or control a desktop mascot pet from SVG through the DIYPets MCP server. | diypets, creator | diypets, creator, skill, user, wants, rig, animate, control, desktop, mascot, pet, svg |
 | `document-skills/docx` | Document toolkit (.docx). Create/edit documents, tracked changes, comments, formatting preservation, text extraction, for professional document processing. | document, skills/docx | document, skills/docx, docx, toolkit, edit, documents, tracked, changes, comments, formatting, preservation, text |
 | `document-skills/pdf` | PDF manipulation toolkit. Extract text/tables, create PDFs, merge/split, fill forms, for programmatic document processing and analysis. | document, skills/pdf | document, skills/pdf, pdf, manipulation, toolkit, extract, text, tables, pdfs, merge, split, fill |
 | `document-skills/pptx` | Presentation toolkit (.pptx). Create/edit slides, layouts, content, speaker notes, comments, for programmatic presentation creation and modification. | document, skills/pptx | document, skills/pptx, pptx, presentation, toolkit, edit, slides, layouts, content, speaker, notes, comments |

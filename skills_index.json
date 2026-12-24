@@ -2133,6 +2133,15 @@
     "source": "unknown"
   },
   {
+    "id": "diypets-creator",
+    "path": "skills/diypets-creator",
+    "category": "uncategorized",
+    "name": "diypets-creator",
+    "description": "Use this skill when a user wants to create, rig, animate or control a desktop mascot pet from SVG through the DIYPets MCP server.",
+    "risk": "safe",
+    "source": "https://github.com/smresponsibilities/diypets"
+  },
+  {
     "id": "django-pro",
     "path": "skills/django-pro",
     "category": "uncategorized",
